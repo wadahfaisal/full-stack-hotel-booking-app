@@ -1,0 +1,10 @@
+node_modules
+
+# /dist
+/my-data
+
+.env
+
+.env.e2e
+
+my-data
